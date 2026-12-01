@@ -26,16 +26,16 @@ img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
 .narrow{max-width:800px;margin:0 auto}
-h1,h2,h3.display{font-family:"Futura Cond",Impact,"Arial Narrow",sans-serif;font-weight:800;text-transform:uppercase;line-height:.95;letter-spacing:.005em;margin:0 0 22px;text-wrap:balance}
+h1,h2,h3.display{font-family:"Futura Cond",Impact,"Arial Narrow",sans-serif;font-weight:800;text-transform:uppercase;line-height:1;letter-spacing:.005em;margin:0 0 22px;text-wrap:balance}
 h1{font-size:clamp(44px,8vw,86px);text-align:center;color:#fff}
 h2{font-size:clamp(38px,6vw,64px);text-align:center;color:var(--ink)}
-.hl{background:var(--neon);color:var(--ink);padding:0 .12em}
-.hl-dark{background:var(--ink);color:var(--neon);padding:0 .12em}
+.hl{background:var(--neon);color:var(--ink);display:inline-block;line-height:.8;padding:.02em .08em 0;vertical-align:baseline}
+.hl-dark{background:var(--ink);color:var(--neon);display:inline-block;line-height:.8;padding:.02em .08em 0;vertical-align:baseline}
 .neon{color:var(--neon)}
 .dark{background:var(--ink);color:#d9dbe0}
 .dark h2{color:#fff}
 .dark p{color:#d9dbe0}
-section{padding:72px 0}
+section{padding:64px 0}
 p{margin:0 0 18px}
 b,strong{font-weight:700;color:inherit}
 .u{text-decoration:underline;font-weight:700}
@@ -43,21 +43,21 @@ b,strong{font-weight:700;color:inherit}
 .topbar{background:var(--neon);color:var(--ink);text-align:center;font-size:13px;font-weight:500;padding:8px 14px}
 
 /* button */
-.btn{display:inline-block;background:var(--neon);color:var(--ink);font-family:"Neue Montreal",Inter,sans-serif;font-weight:700;font-style:italic;font-size:22px;text-decoration:none;text-transform:uppercase;padding:18px 40px;border-radius:10px;transform:rotate(-2deg);box-shadow:0 8px 0 #0a0a0a;transition:transform .12s}
-.btn:hover{transform:rotate(-2deg) translateY(-2px)}
+.btn{display:inline-block;background:var(--neon);color:var(--ink);font-family:"Neue Montreal",Inter,sans-serif;font-weight:700;font-style:italic;font-size:22px;text-decoration:none;text-transform:uppercase;padding:18px 40px;border-radius:10px;box-shadow:0 6px 0 #0a0a0a;transition:transform .12s}
+.btn:hover{transform:translateY(-2px)}
 .btn.black{background:var(--ink);color:#fff;box-shadow:0 8px 0 rgba(0,0,0,.25)}
-.cta{text-align:center;margin:36px 0 10px}
+.cta{text-align:center;margin:32px 0 0}
 
 /* hero */
-.hero{background:var(--ink);padding:48px 0 60px}
+.hero{background:var(--ink);padding:44px 0 8px}
 .video{max-width:960px;margin:0 auto 46px;aspect-ratio:16/9;background:#111;border-radius:6px;overflow:hidden}
 .video wistia-player{display:block;width:100%;height:100%}
-.hero .copy{max-width:800px;margin:48px auto 0;color:#d9dbe0}
+.hero .copy{max-width:800px;margin:40px auto 0;color:#d9dbe0}
 .hero .copy p.strong{color:#fff;font-weight:500}
 
 /* testimonials */
-.results{padding:72px 0 56px}
-.slider{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 20px 24px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.results{padding:40px 0 30px}
+.slider{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 20px 14px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 .slider::-webkit-scrollbar{display:none}
 .slider img{flex:0 0 360px;width:360px;scroll-snap-align:center;border-radius:12px}
 .dots{text-align:center;color:#555;font-size:12px;letter-spacing:.3em}
@@ -84,8 +84,8 @@ hr.rule{border:0;border-top:1px solid #d6d6d6;margin:0 auto;max-width:1040px}
 .feat p{margin:0;font-size:15px}
 
 /* bonuses */
-.bonuses{background:var(--ink) url(/assets/img/line-bg2.png) center top/cover no-repeat;padding:80px 0}
-.card{background:#fff;border-radius:16px;padding:34px 30px;display:grid;grid-template-columns:1.15fr 1fr;gap:26px;align-items:center;margin:0 0 70px;color:#222}
+.bonuses{background:var(--ink) url(/assets/img/line-bg2.png) center top/cover no-repeat;padding:64px 0}
+.card{background:#fff;border-radius:16px;padding:34px 30px;display:grid;grid-template-columns:1.15fr 1fr;gap:26px;align-items:center;margin:0 0 28px;color:#222}
 .card h3{font-family:"Neue Montreal",Inter,sans-serif;font-size:30px;line-height:1.15;color:var(--ink);margin:0 0 14px;font-weight:700}
 .tag{display:inline-block;background:var(--ink);color:var(--neon);font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px;margin-bottom:14px}
 .tag.neon{background:var(--neon);color:var(--ink)}
@@ -95,7 +95,7 @@ hr.rule{border:0;border-top:1px solid #d6d6d6;margin:0 auto;max-width:1040px}
 .card .free{position:relative}
 
 /* who */
-.who{background:var(--ink) url(/assets/img/ross-bobby.png) right bottom/contain no-repeat;padding:90px 0;color:#d9dbe0}
+.who{background:var(--ink) url(/assets/img/ross-bobby.png) right bottom/contain no-repeat;padding:70px 0;color:#d9dbe0}
 .who .mobile-photo{display:none}
 .who .wrap{max-width:1040px}
 .who .inner{max-width:430px}
@@ -106,7 +106,8 @@ hr.rule{border:0;border-top:1px solid #d6d6d6;margin:0 auto;max-width:1040px}
 /* commit */
 .commit{background:#eef2f5}
 .commit p{color:#222}
-.commit img{width:100%;max-width:720px;margin:0 auto 40px}
+.commit .hl{display:inline;line-height:inherit;padding:0 .12em}
+.commit img{width:100%;max-width:720px;margin:0 auto 30px}
 .commit .copy{max-width:760px;margin:0 auto}
 
 /* guarantee */
@@ -140,12 +141,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 footer a{color:var(--muted);text-decoration:none;margin-right:16px}
 
 @media (max-width:760px){
-  section{padding:54px 0}
+  section{padding:44px 0}
+  .hero{padding-top:30px}
+  .hero .copy{margin-top:30px}
   .cols{grid-template-columns:1fr}
   .card{grid-template-columns:1fr;padding:26px 20px}
   .card img{max-width:300px}
-    .who{background:var(--ink) url(/assets/img/ross-bobby-mobile.jpg) center bottom/100% auto no-repeat;padding:70px 0 0}
-  .who .mobile-photo{display:block;width:100%;max-width:420px;margin:30px auto 0}
+    .who{background:var(--ink) url(/assets/img/ross-bobby-mobile.jpg) center bottom/100% auto no-repeat;padding:50px 0 0}
+  .who .mobile-photo{display:block;width:100%;max-width:420px;margin:20px auto 0}
   .who .inner{max-width:none}
   .btn{font-size:18px;padding:16px 26px}
   .slider img{flex-basis:300px;width:300px}
@@ -245,7 +248,6 @@ fbq('init', '633785972254054');fbq('track', 'PageView');
 <section class="bonuses">
   <div class="wrap">
     <h2 style="color:#fff">Order today and get <span class="hl">three</span><br>free <span class="neon">bonuses</span></h2>
-    <div style="height:30px"></div>
 
     <div class="card">
       <div>
